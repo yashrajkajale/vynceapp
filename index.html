@@ -1,0 +1,1035 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vynce - Where Your Vibe Goes Viral</title>
+
+<meta name="description" content="Join Vynce! Express yourself, share thoughts, discover content, connect with people and enjoy exciting daily referral rewards.">
+
+<meta name="theme-color" content="#050810">
+
+<!-- Social Media Preview -->
+<meta property="og:title" content="Vynce - Where Your Vibe Goes Viral">
+<meta property="og:description" content="Your world, your people, your Vynce. Download the app today!">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOUR-DOMAIN.com">
+<meta property="og:image" content="https://YOUR-DOMAIN.com/preview.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vynce - Where Your Vibe Goes Viral">
+<meta name="twitter:description" content="Join Vynce and discover a new social experience.">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #050810;
+    --card: #0c1628;
+    --blue: #168cff;
+    --light-blue: #62c9ff;
+    --text: #ffffff;
+    --muted: #9aaac0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: auto;
+}
+
+/* BACKGROUND GLOW */
+
+body::before {
+    content: "";
+    position: fixed;
+    top: -250px;
+    left: -200px;
+    width: 500px;
+    height: 500px;
+    background: #087bff;
+    filter: blur(180px);
+    opacity: .12;
+    pointer-events: none;
+    z-index: -1;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    bottom: -250px;
+    right: -200px;
+    width: 500px;
+    height: 500px;
+    background: #168cff;
+    filter: blur(180px);
+    opacity: .12;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* NAVBAR */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.logo span {
+    color: var(--blue);
+    text-shadow: 0 0 20px var(--blue);
+}
+
+.nav-btn {
+    padding: 12px 24px;
+    border: 1px solid var(--blue);
+    border-radius: 30px;
+    color: white;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.nav-btn:hover {
+    background: var(--blue);
+    box-shadow: 0 0 25px #168cff88;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 65px 0 90px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tag {
+    display: inline-block;
+    padding: 11px 20px;
+    border-radius: 30px;
+    background: #168cff18;
+    border: 1px solid #168cff55;
+    color: var(--light-blue);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(43px, 6vw, 76px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #168cff, #65d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+    max-width: 540px;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+/* DOWNLOAD BUTTONS */
+
+.download-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.download-btn {
+    min-width: 195px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 20px;
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.download-btn .store-icon {
+    font-size: 29px;
+}
+
+.download-btn .store-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.download-btn small {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.download-btn strong {
+    font-size: 16px;
+}
+
+.android {
+    color: white;
+    background: linear-gradient(135deg, #087fff, #1749c7);
+    box-shadow: 0 0 25px #168cff40;
+}
+
+.ios {
+    color: white;
+    background: linear-gradient(135deg, #18263b, #0b1220);
+    border: 1px solid #52739d;
+}
+
+.android:hover,
+.ios:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px #168cff65;
+}
+
+/* PHONE MOCKUP */
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.phone {
+    width: 285px;
+    height: 510px;
+    padding: 24px 18px;
+    border: 5px solid #293b55;
+    border-radius: 40px;
+    background: linear-gradient(155deg, #142743, #050810 70%);
+    box-shadow:
+        0 0 50px #168cff55,
+        inset 0 0 30px #168cff12;
+    transform: rotate(4deg);
+    position: relative;
+}
+
+.phone-notch {
+    width: 85px;
+    height: 18px;
+    background: #03060b;
+    border-radius: 20px;
+    margin: -10px auto 25px;
+}
+
+.phone-top {
+    text-align: center;
+    color: #8ba4c7;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.phone-logo {
+    font-size: 43px;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 42px;
+}
+
+.phone-logo span {
+    color: var(--blue);
+}
+
+.phone-subtitle {
+    text-align: center;
+    font-size: 9px;
+    color: #a3b4ca;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.phone-card {
+    margin-top: 35px;
+    padding: 18px;
+    border-radius: 16px;
+    background: linear-gradient(130deg, #174b88, #09152c);
+    border: 1px solid #168cff65;
+    box-shadow: 0 0 20px #168cff20;
+}
+
+.phone-card h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.phone-card p {
+    color: #b7c9df;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.phone-card.second {
+    margin-top: 13px;
+    background: linear-gradient(130deg, #12345e, #09152c);
+}
+
+.phone-bottom {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+    font-size: 21px;
+    color: var(--light-blue);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 90px 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.section-title span {
+    color: var(--blue);
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 50px;
+}
+
+/* FEATURES */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+    text-align: left;
+}
+
+.feature {
+    padding: 32px;
+    border-radius: 20px;
+    border: 1px solid #168cff2e;
+    background: linear-gradient(145deg, #111f35, #080e19);
+    transition: .3s;
+}
+
+.feature:hover {
+    transform: translateY(-7px);
+    border-color: var(--blue);
+    box-shadow: 0 0 30px #168cff25;
+}
+
+.feature-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    border-radius: 16px;
+    background: #168cff20;
+    margin-bottom: 23px;
+}
+
+.feature h3 {
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.feature p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    text-align: left;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.about-content h2 span {
+    color: var(--blue);
+}
+
+.about-content p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.about-visual {
+    flex: 1;
+    padding: 45px;
+    border: 1px solid #168cff55;
+    border-radius: 25px;
+    background: radial-gradient(circle, #164b8b, #081326 75%);
+    text-align: center;
+}
+
+.about-visual .big-logo {
+    font-size: 65px;
+    font-weight: 900;
+    text-shadow: 0 0 35px #168cff;
+}
+
+.about-visual .big-logo span {
+    color: var(--light-blue);
+}
+
+.about-visual p {
+    color: #b4d3f5;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+/* CTA */
+
+.cta {
+    margin: 70px auto 90px;
+    padding: 75px 25px;
+    text-align: center;
+    border-radius: 28px;
+    border: 1px solid #168cff70;
+    background: radial-gradient(circle at center, #164d8e, #081326 75%);
+    box-shadow: 0 0 50px #168cff15;
+}
+
+.cta h2 {
+    font-size: clamp(29px, 4vw, 42px);
+    margin-bottom: 17px;
+}
+
+.cta p {
+    color: #c0d1e6;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.cta .download-buttons {
+    justify-content: center;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 0;
+    text-align: center;
+    border-top: 1px solid #1c2c43;
+}
+
+footer .logo {
+    font-size: 27px;
+}
+
+footer p {
+    color: #788ba5;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.footer-links {
+    margin-top: 20px;
+}
+
+.footer-links a {
+    display: inline-block;
+    color: var(--light-blue);
+    margin: 5px 12px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE TABLET */
+
+@media(max-width: 900px) {
+
+    .hero {
+        gap: 25px;
+    }
+
+    .phone {
+        transform: scale(.9) rotate(3deg);
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        gap: 30px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media(max-width: 650px) {
+
+    .container {
+        width: 90%;
+    }
+
+    nav {
+        padding: 20px 0;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-btn {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 0 45px;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: clamp(40px, 11vw, 58px);
+    }
+
+    .hero-description {
+        font-size: 15px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .download-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: 340px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .download-btn {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .phone {
+        transform: scale(.9);
+        margin: -10px 0;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .feature {
+        padding: 27px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .about-visual {
+        width: 100%;
+        padding: 45px 15px;
+    }
+
+    .cta {
+        margin: 40px auto 65px;
+        padding: 55px 20px;
+    }
+
+    .cta .download-buttons {
+        max-width: 100%;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media(max-width: 360px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-btn {
+        padding: 9px 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .phone {
+        transform: scale(.82);
+        margin: -35px 0;
+    }
+
+    .about-visual .big-logo {
+        font-size: 48px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">VYNCE<span>.</span></div>
+
+    <a href="#download" class="nav-btn">
+        Download App ↓
+    </a>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">
+            WELCOME TO VYNCE
+        </div>
+
+        <h1>
+            Where Your<br>
+            <span>Vibe Goes Viral.</span>
+        </h1>
+
+        <p class="hero-description">
+            More than just a social platform.
+            Express yourself, share your thoughts,
+            discover amazing content, connect with people
+            and enjoy exciting daily experiences.
+            Your world, your people, your Vynce.
+        </p>
+
+        <div class="download-buttons" id="download">
+
+            <!-- ANDROID LINK -->
+
+            <a class="download-btn android"
+               href="https://play.google.com/store/apps/details?id=com.vynce.socials"
+               target="_blank"
+               rel="noopener">
+
+                <span class="store-icon">▶</span>
+
+                <span class="store-text">
+                    <small>AVAILABLE ON</small>
+                    <strong>Google Play</strong>
+                </span>
+
+            </a>
+
+            <!-- IOS LINK: REPLACE WITH APP STORE URL LATER -->
+
+            <a class="download-btn ios"
+               href="https://play.google.com/store/apps/details?id=com.vynce.socials"
+               target="_blank"
+               rel="noopener">
+
+                <span class="store-icon"></span>
+
+                <span class="store-text">
+                    <small>DOWNLOAD ON</small>
+                    <strong>App Store</strong>
+                </span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- PHONE MOCKUP -->
+
+    <div class="hero-visual">
+
+        <div class="phone">
+
+            <div class="phone-notch"></div>
+
+            <div class="phone-top">
+                YOUR SOCIAL WORLD
+            </div>
+
+            <div class="phone-logo">
+                VYNCE<span>.</span>
+            </div>
+
+            <div class="phone-subtitle">
+                WHERE YOUR VIBE GOES VIRAL
+            </div>
+
+            <div class="phone-card">
+
+                <h3>💬 Express Yourself</h3>
+
+                <p>
+                    Share your thoughts, express your
+                    emotions and connect with people
+                    around the world.
+                </p>
+
+            </div>
+
+            <div class="phone-card second">
+
+                <h3>🎁 Refer & Earn</h3>
+
+                <p>
+                    Invite friends to Vynce and
+                    participate in daily rewards.
+                </p>
+
+            </div>
+
+            <div class="phone-bottom">
+                <span>⌂</span>
+                <span>♡</span>
+                <span>＋</span>
+                <span>♙</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES SECTION -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        Explore the <span>Vynce Experience</span>
+    </h2>
+
+    <p class="section-description">
+        Express. Connect. Discover. Experience something new.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+
+            <div class="feature-icon">💬</div>
+
+            <h3>Share Your Thoughts</h3>
+
+            <p>
+                Express your feelings, share your ideas
+                and let your voice reach people.
+                Every thought has a story.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">🌎</div>
+
+            <h3>Discover & Connect</h3>
+
+            <p>
+                Explore content, discover new perspectives
+                and connect with people in the Vynce community.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">🎁</div>
+
+            <h3>Refer & Earn</h3>
+
+            <p>
+                Invite your friends to Vynce and
+                participate in eligible daily rewards
+                through our referral program.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">⚡</div>
+
+            <h3>Daily Experiences</h3>
+
+            <p>
+                Return every day to explore fresh
+                experiences and discover what's new.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">👤</div>
+
+            <h3>Your Personal Profile</h3>
+
+            <p>
+                Build your identity, personalize
+                your profile and let everyone
+                discover your vibe.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">💙</div>
+
+            <h3>Made for Everyone</h3>
+
+            <p>
+                A space to express yourself,
+                explore different perspectives
+                and become part of a community.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="section">
+
+    <div class="about">
+
+        <div class="about-content">
+
+            <h2>
+                Not Just Another App.<br>
+                <span>It's Your Vynce.</span>
+            </h2>
+
+            <p>
+                Vynce brings social expression and
+                exciting community experiences together.
+                Whether you want to share a thought,
+                explore content, connect with others
+                or invite your friends, Vynce gives
+                you a place to do it.
+
+                <br><br>
+
+                We believe everyone has something
+                worth sharing. Your thoughts,
+                your emotions, your ideas and your vibe
+                deserve a space of their own.
+            </p>
+
+        </div>
+
+
+        <div class="about-visual">
+
+            <div class="big-logo">
+                VYNCE<span>.</span>
+            </div>
+
+            <p>
+                WHERE YOUR VIBE GOES VIRAL
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DOWNLOAD CTA -->
+
+<section class="cta">
+
+    <h2>
+        Ready to Join Vynce?
+    </h2>
+
+    <p>
+        Your vibe deserves to be seen.<br>
+        Start your journey with Vynce today.
+    </p>
+
+    <div class="download-buttons">
+
+        <a class="download-btn android"
+           href="https://play.google.com/store/apps/details?id=com.vynce.socials"
+           target="_blank"
+           rel="noopener">
+
+            <span class="store-icon">▶</span>
+
+            <span class="store-text">
+                <small>GET IT ON</small>
+                <strong>Google Play</strong>
+            </span>
+
+        </a>
+
+
+        <!-- REPLACE THIS LINK WITH YOUR GENUINE APP STORE URL -->
+
+        <a class="download-btn ios"
+           href="https://play.google.com/store/apps/details?id=com.vynce.socials"
+           target="_blank"
+           rel="noopener">
+
+            <span class="store-icon"></span>
+
+            <span class="store-text">
+                <small>DOWNLOAD ON</small>
+                <strong>App Store</strong>
+            </span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="logo">
+            VYNCE<span>.</span>
+        </div>
+
+        <p>
+            Where Your Vibe Goes Viral.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#download">Download App</a>
+
+            <a href="#features">Explore Vynce</a>
+
+        </div>
+
+        <p>
+            © <span id="year"></span> Vynce.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script>
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
